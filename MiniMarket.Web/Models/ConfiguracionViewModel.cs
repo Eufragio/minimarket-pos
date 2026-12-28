@@ -25,10 +25,10 @@ namespace MiniMarket.Web.Models
 
         [Required]
         [Range(0, 100)]
-        [Display(Name = "Porcentaje de IGV")]
+        [Display(Name = "Porcentaje de ISV")]
         public decimal IgvPorcentaje { get; set; } = 18.00m;
 
         [Display(Name = "Símbolo de Moneda")]
-        public string MonedaSimbolo { get; set; } = "$";
+        public string MonedaSimbolo { get; set; } = "L";
     }
 }
