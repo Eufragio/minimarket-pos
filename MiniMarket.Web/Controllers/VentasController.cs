@@ -197,7 +197,7 @@ namespace MiniMarket.Web.Controllers
             ViewBag.Configuracion = config ?? new Configuracion 
             { 
                 NombreEmpresa = "EMPRESA NO CONFIGURADA", 
-                Ruc = "00000000000", 
+                Ruc = "00000000000000", 
                 Direccion = "Configure el sistema" 
             };
             

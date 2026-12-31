@@ -10,7 +10,7 @@ namespace MiniMarket.Web.Models
         public string NombreEmpresa { get; set; } = "MiniMarket Pro";
 
         [Required]
-        public string Ruc { get; set; } = "00000000000";
+        public string Ruc { get; set; } = "00000000000000";
 
         public string Direccion { get; set; } = "Dirección por defecto";
 
@@ -18,7 +18,7 @@ namespace MiniMarket.Web.Models
 
         public string EmailContacto { get; set; }
 
-        public decimal IgvPorcentaje { get; set; } = 18.00m;
+        public decimal IgvPorcentaje { get; set; } = 15.00m;
 
         // CAMBIO: Renombrado a MonedaSimbolo para corregir el error en Vistas
         public string MonedaSimbolo { get; set; } = "L";

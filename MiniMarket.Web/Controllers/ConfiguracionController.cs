@@ -38,8 +38,8 @@ namespace MiniMarket.Web.Controllers
             {
                 // Valores por defecto si es la primera vez
                 model.NombreEmpresa = "Mi MiniMarket";
-                model.Ruc = "00000000000";
-                model.IgvPorcentaje = 18;
+                model.Ruc = "00000000000000";
+                model.IgvPorcentaje = 15;
             }
 
             return View(model);

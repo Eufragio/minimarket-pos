@@ -8,7 +8,7 @@ namespace MiniMarket.Web.Models
         public int Id { get; set; }
 
         [Required]
-        [Display(Name = "RUC")]
+        [Display(Name = "RTN")]
         public string Ruc { get; set; }
 
         [Required]

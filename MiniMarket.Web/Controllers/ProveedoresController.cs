@@ -102,13 +102,13 @@ namespace MiniMarket.Web.Controllers
 
             string busqueda = term.Trim().ToLower();
 
-            // Buscamos proveedores Activos que coincidan por Nombre o RUC
+            // Buscamos proveedores Activos que coincidan por Nombre o RTN
             var proveedores = await _context.Proveedores
                 .Where(p => p.Estado == true && 
                            (p.RazonSocial.ToLower().Contains(busqueda) || p.Ruc.Contains(busqueda)))
                 .Select(p => new {
                     id = p.Id,
-                    text = $"{p.RazonSocial} | RUC: {p.Ruc}" // Lo que se ve en la lista
+                    text = $"{p.RazonSocial} | RTN: {p.Ruc}" // Lo que se ve en la lista
                 })
                 .Take(10) // Limitamos a 10 resultados
                 .ToListAsync();
