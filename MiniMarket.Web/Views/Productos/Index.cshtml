@@ -48,7 +48,7 @@
                                 <span class="badge bg-info text-dark">@item.Categoria.Nombre</span>
                             </td>
                             <td class="text-end fw-bold text-success">
-                                $ @item.Precio.ToString("N2")
+                                @Moneda.Simbolo @item.Precio.ToString("N2")
                             </td>
                             <td class="text-center">
                                 @if (item.Stock <= item.StockMinimo)

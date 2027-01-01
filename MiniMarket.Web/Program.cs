@@ -21,6 +21,7 @@ builder.Services.AddDefaultIdentity<IdentityUser>(options =>
 .AddEntityFrameworkStores<ApplicationDbContext>();
 
 // 3. Servicios Web
+builder.Services.AddScoped<MiniMarket.Web.Services.MonedaService>();
 builder.Services.AddControllersWithViews();
 builder.Services.AddRazorPages(); // ¡IMPORTANTE PARA EL LOGIN!
 

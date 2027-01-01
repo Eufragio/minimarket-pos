@@ -24,7 +24,7 @@
                     <div class="col-6">
                         <label class="form-label fw-bold">PRECIO UNIT.</label>
                         <div class="input-group">
-                            <span class="input-group-text">$</span>
+                            <span class="input-group-text">@Moneda.Simbolo</span>
                             <input type="text" class="form-control bg-white fw-bold" id="txtPrecio" readonly>
                         </div>
                     </div>
@@ -49,7 +49,7 @@
                 
                 <div class="bg-light p-3 rounded text-center border">
                     <small class="text-muted d-block fw-bold">TOTAL A PAGAR</small>
-                    <h1 class="display-4 fw-bold text-success m-0" id="lblTotalGrande">$ 0.00</h1>
+                    <h1 class="display-4 fw-bold text-success m-0" id="lblTotalGrande">@Moneda.Simbolo 0.00</h1>
                 </div>
             </div>
         </div>
@@ -208,7 +208,7 @@
 
                 Swal.fire({
                     title: '¿Procesar Venta?',
-                    text: `Total a cobrar: $ ${_total.toFixed(2)}`,
+                    text: `Total a cobrar: ${MONEDA} ${_total.toFixed(2)}`,
                     icon: 'question',
                     showCancelButton: true,
                     confirmButtonText: 'Sí, Cobrar',
@@ -300,7 +300,7 @@
                 $('#emptyState').show();
             }
 
-            $('#lblTotalGrande').text('$ ' + _total.toFixed(2));
+            $('#lblTotalGrande').text(MONEDA + ' ' + _total.toFixed(2));
             $('#badgeCount').text(_productosLista.length + ' items');
         }
 
